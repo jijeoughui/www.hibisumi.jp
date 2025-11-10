@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <title>HIBISUMI SKINCARE</title>
+  <link href="style.css" rel="stylesheet">
+  <style>
+    /* 상단 고정 헤더로 인한 여백 확보 */
+    body {
+      padding-top: 150px; /* top-nav(50px) + header(100px) */
+    }
+
+    /* 서브페이지 메인 구조 */
+    .main-subpage {
+      max-width: 1000px;
+      margin: 0 auto;
+      padding: 60px 20px;
+      box-sizing: border-box;
+      text-align: center;
+    }
+
+    .main-subpage h2 {
+      font-size: 28px;
+      color: #b3d8f7; /* 브랜드 메인 색 */
+      margin-bottom: 30px;
+    }
+
+    .main-subpage p {
+      font-size: 16px;
+      color: #555;
+      line-height: 1.8;
+    }
+  </style>
+</head>
+
+<body>
+  <!-- ✅ 최상단 네비게이션바 -->
+  <div class="top-nav">
+    <a href="aboutus.html">ABOUT US</a>
+    <a href="store.html">STORE</a>
+    <a href="membership.html">MEMBERSHIP</a>
+    <span class="divider">|</span>
+    <a href="login.html">LOGIN</a>
+  </div>
+
+  <!-- ✅ 로고 + 메뉴바 -->
+  <header class="header">
+    <div class="logo">
+      <a href="index.html">
+        <img src="images/logo.png" alt="HIBISUMI ロゴ">
+      </a>
+    </div>
+    <nav class="nav">
+      <ul>
+        <li><a href="skin.html">スキンケア</a></li>
+        <li><a href="body.html">ボディケア</a></li>
+        <li><a href="#">アクセサリー</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- 로고 아래, 네비게이션 바로 아래 위치 -->
+<nav class="breadcrumb">
+  <a href="index.html">HOME</a>/ SKINCARE
+</nav>
+
+<!-- ✅ 서브페이지 메인 콘텐츠 -->
+<main class="main-second" 
+  style="text-align:center; padding:20px 20px; display:flex; flex-direction:column; align-items:center;">
+  
+  <h2 style="font-size:32px; color:#b3d8f7; margin-bottom:60px;">スキンケア</h2>
+    <div class="product-list">
+    <!-- 상품 1 -->
+    <div class="product-item">
+      <div class="product-img">
+        <img src="images/sub_1.jpg" alt="[日々澄み 肌和] 化粧水">
+      </div>
+      <p class="product-name">[日々澄み 肌和] 化粧水</p>
+      <div class="product-price-wrapper">
+        <span class="product-tax">税込</span>
+        <span class="product-price">¥1,990</span>
+      </div>
+    </div>
+
+    <!-- 상품 2 -->
+    <div class="product-item">
+      <div class="product-img">
+        <img src="images/sub_2.jpg" alt="[日々澄み 肌和] 乳液">
+      </div>
+      <p class="product-name">[日々澄み 肌和] 乳液</p>
+      <div class="product-price-wrapper">
+        <span class="product-tax">税込</span>
+        <span class="product-price">¥1,990</span>
+      </div>
+    </div>
+
+    <!-- 상품 3 -->
+    <div class="product-item">
+      <div class="product-img">
+        <img src="images/sub_3.jpg" alt="[日々澄み 肌和] クリーム">
+      </div>
+      <p class="product-name">[日々澄み 肌和] クリーム</p>
+      <div class="product-price-wrapper">
+        <span class="product-tax">税込</span>
+        <span class="product-price">¥2,490</span>
+      </div>
+    </div>
+  </div>
+</main>
+
+
+  <!-- ✅ 푸터 -->
+  <footer class="footer">
+    <p>Copyright © 2025 HIBISUMI All Rights Reserved.</p>
+  </footer>
+</body>
+</html>

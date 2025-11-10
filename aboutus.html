@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <title>HIBISUMI ABOUTUS</title>
+  <link href="style.css" rel="stylesheet">
+  <style>
+    /* 상단 고정 헤더로 인한 여백 확보 */
+    body {
+      padding-top: 150px; /* top-nav(50px) + header(100px) */
+    }
+
+    /* 서브페이지 메인 구조 */
+    .main-subpage {
+      max-width: 1000px;
+      margin: 0 auto;
+      padding: 60px 20px;
+      box-sizing: border-box;
+      text-align: center;
+    }
+
+    .main-subpage h2 {
+      font-size: 28px;
+      color: #b3d8f7; /* 브랜드 메인 색 */
+      margin-bottom: 30px;
+    }
+
+    .main-subpage p {
+      font-size: 16px;
+      color: #555;
+      line-height: 1.8;
+    }
+  </style>
+</head>
+
+
+<body>
+  <!-- 최상단 네비게이션바 -->
+  <div class="top-nav">
+    <a href="aboutus.html">ABOUT US</a>
+    <a href="store.html">STORE</a>
+    <a href="membership.html">MEMBERSHIP</a>
+    <span class="divider">|</span>
+    <a href="login.html">LOGIN</a>
+  </div>
+
+  <!-- 로고 + 메뉴바 -->
+  <header class="header">
+    <div class="logo">
+      <a href="index.html">
+        <img src="images/logo.png" alt="HIBISUMI ロゴ">
+      </a>
+    </div>
+    <nav class="nav">
+      <ul>
+        <li><a href="skin.html">スキンケア</a></li>
+        <li><a href="body.html">ボディケア</a></li>
+        <li><a href="#">アクセサリー</a></li>
+      </ul>
+    </nav>
+  </header>
+
+<nav class="breadcrumb">
+  <a href="index.html">HOME</a>/ ABOUT US
+</nav>
+
+<!-- 메인 슬로건 -->
+<h2 style="
+    font-family:'ＭＳ 明朝','MS Mincho',serif;
+    font-size:32px; color:#b3d8f7;
+    margin:40px 0 20px 0;">
+  “毎日を澄んだ肌で”
+</h2>
+<div style="width:2px; height:40px; background:#ccc; margin:20px auto;"></div>
+
+<p style="
+    max-width:700px;
+    color:#555; font-size:16px; line-height:1.8;
+    text-align:center;
+    margin:20px auto 60px auto;">
+  日々澄みは、自然のやさしい力を信じています。<br>
+  肌に本当に必要な成分だけを選び、刺激を抑え、<br>
+  心までほっとするようなスキンケアをお届けします。<br>
+  複雑なステップよりも、肌本来の力を引き出すこと。<br>
+  それが、日々澄みの哲学です。
+</p>
+
+<!-- 4분할 배경 영역 -->
+<div style="
+    display:grid;
+    grid-template-columns:repeat(2,1fr);
+    grid-template-rows:repeat(2,1fr);
+    gap:0;
+    width:100%;
+    height:600px;
+    margin:0;
+  ">
+
+  <!-- 1 -->
+  <div style="
+      background-image:url('images/about_1.jpg');
+      background-size:cover;
+      background-position:center;
+      display:flex; justify-content:center; align-items:center;">
+    <span style="font-size:18px; color:#fff;">ありのままの肌に、まっすぐに</span>
+  </div>
+
+  <!-- 2 -->
+  <div style="
+      background-image:url('images/about_2.jpg');
+      background-size:cover;
+      background-position:center;
+      display:flex; justify-content:center; align-items:center;">
+    <span style="font-size:18px; color:#fff;">心まで澄み渡るような清らかさ</span>
+  </div>
+
+  <!-- 3 -->
+  <div style="
+      background-image:url('images/about_3.jpg');
+      background-size:cover;
+      background-position:center;
+      display:flex; justify-content:center; align-items:center;">
+    <span style="font-size:18px; color:#fff;">そっと包み込むようなやさしさ</span>
+  </div>
+
+  <!-- 4 -->
+  <div style="
+      background-image:url('images/about_4.jpg');
+      background-size:cover;
+      background-position:center;
+      display:flex; justify-content:center; align-items:center;">
+    <span style="font-size:18px; color:#fff;">無理をしない美しさを、毎日に</span>
+  </div>
+
+</div>
+
+<!-- 푸터 -->
+<footer class="footer" style="margin:0; text-align:center; padding:30px 0;">
+  <p>Copyright © 2025 HIBISUMI All Rights Reserved.</p>
+</footer>
+
+</body>
+</html>

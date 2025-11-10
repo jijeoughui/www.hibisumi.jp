@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <title>HIBISUMI | STORE</title>
+  <link href="style.css" rel="stylesheet">
+  <style>
+    /* 상단 고정 헤더로 인한 여백 확보 */
+    body {
+      padding-top: 150px; /* top-nav(50px) + header(100px) */
+    }
+
+    /* 서브페이지 메인 구조 */
+    .main-subpage {
+      max-width: 1000px;
+      margin: 0 auto;
+      padding: 60px 20px;
+      box-sizing: border-box;
+      text-align: center;
+    }
+
+    .main-subpage h2 {
+      font-size: 28px;
+      color: #b3d8f7; /* 브랜드 메인 색 */
+      margin-bottom: 30px;
+    }
+
+    .main-subpage p {
+      font-size: 16px;
+      color: #555;
+      line-height: 1.8;
+    }
+  </style>
+</head>
+
+<body>
+  <!-- ✅ 최상단 네비게이션바 -->
+  <div class="top-nav">
+    <a href="aboutus.html">ABOUT US</a>
+    <a href="store.html">STORE</a>
+    <a href="membership.html">MEMBERSHIP</a>
+    <span class="divider">|</span>
+    <a href="login.html">LOGIN</a>
+  </div>
+
+  <!-- ✅ 로고 + 메뉴바 -->
+  <header class="header">
+    <div class="logo">
+      <a href="index.html">
+        <img src="images/logo.png" alt="HIBISUMI ロゴ">
+      </a>
+    </div>
+    <nav class="nav">
+      <ul>
+        <li><a href="skin.html">スキンケア</a></li>
+        <li><a href="body.html">ボディケア</a></li>
+        <li><a href="#">アクセサリー</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- 로고 아래, 네비게이션 바로 아래 위치 -->
+<nav class="breadcrumb">
+  <a href="index.html">HOME</a>/ STORE
+</nav>
+
+
+<!-- ✅ 서브페이지 메인 콘텐츠 -->
+<main class="main-second" 
+  style="text-align:center; padding:20px 20px; display:flex; flex-direction:column; align-items:center;">
+  
+  <h2 style="font-size:32px; color:#b3d8f7; margin-bottom:60px;">STORE</h2>
+  
+  <iframe
+    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3241.139689679385!2d139.70136121010046!3d35.673562272475415!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x60188cbbb53aaef7%3A0x7dd72afd999bc15b!2z44CSMTUxLTAwNTEgVG9reW8sIFNoaWJ1eWEsIFNlbmRhZ2F5YSwgMy1jaMWNbWXiiJI2MuKIkjkg5p2x5Lqs44OH44K244Kk44Oz5bCC6ZaA5a2m5qChMeWPt-mkqA!5e0!3m2!1sko!2sjp!4v1757902729578!5m2!1sko!2sjp"
+    width="80%" height="450" style="border:0; border-radius:8px; margin-bottom:40px; box-shadow:0 4px 12px rgba(0,0,0,0.1);" 
+    allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade">
+  </iframe>
+  
+  <h3 style="font-size:22px; margin-bottom:10px; color:#333;">日々澄本店</h3>
+  
+  <p style="font-size:16px; color:#555; line-height:1.8;">
+    〒151-0051<br>
+    東京都渋谷区千駄ヶ谷3-62-8JR山手線 「原宿」 駅 竹下口下車 徒歩3分<br>
+    地下鉄千代田線 「明治神宮前 (原宿)」 駅 2番出口竹下口下車 徒歩5分
+  </p>
+</main>
+
+  <!-- ✅ 푸터 -->
+  <footer class="footer">
+    <p>Copyright © 2025 HIBISUMI All Rights Reserved.</p>
+  </footer>
+</body>
+</html>

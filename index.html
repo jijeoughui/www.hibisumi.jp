@@ -4,18 +4,19 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>HIBISUMI HOME</title>
-  <link rel="stylesheet" href="HIBISUMI.css">
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
   <!-- 최상단 네비게이션바 -->
-  <div class="top-nav">
-    <a href="#">ABOUT US</a>
-    <a href="#">STORE</a>
-    <a href="#">MEMBERSHIP</a>
-    <span class="divider">|</span>
-    <a href="#">LOGIN</a>
-  </div>
+<div class="top-nav">
+  <a href="aboutus.html">ABOUT US</a>
+  <a href="store.html">STORE</a>
+  <a href="membership.html">MEMBERSHIP</a>
+  <span class="divider">|</span>
+  <a href="login.html">LOGIN</a>
+</div>
+
 
   <!-- 로고 + 메뉴바 -->
   <header class="header">
@@ -24,8 +25,8 @@
     </div>
     <nav class="nav">
       <ul>
-        <li><a href="#">スキンケア</a></li>
-        <li><a href="#">ボディケア</a></li>
+        <li><a href="skin.html">スキンケア</a></li>
+        <li><a href="body.html">ボディケア</a></li>
         <li><a href="#">アクセサリー</a></li>
       </ul>
     </nav>
@@ -40,9 +41,6 @@
     <div class="slide">
       <img src="images/2.jpg" alt="ビジュアル2">
     </div>
-    <div class="slide">
-      <img src="images/3.jpg" alt="ビジュアル3">
-    </div>
 
     <!-- 좌우 버튼 -->
     <button class="prev-btn">&lt;</button>  <!-- < -->
@@ -50,7 +48,7 @@
 
     <!-- 페이지 표시 -->
     <div class="slide-indicator">
-      <span id="current-slide">1</span> / <span id="total-slide">3</span>
+      <span id="current-slide">1</span> / <span id="total-slide">2</span>
     </div>
   </div>
 </section>
@@ -96,7 +94,8 @@
   transform: translateY(-50%);
   background: none;
   border: none;
-  color: #fff;
+  color: #000;
+  opacity: 30%;
   font-size: 40px;
   cursor: pointer;
   transition: opacity 0.3s ease;
@@ -115,7 +114,8 @@
   bottom: 20px;
   left: 50%;
   transform: translateX(-50%);
-  background: #fff;
+  background: #000;
+  opacity: 30%;
   color: #fff;
   padding: 6px 14px;
   border-radius: 20px;
@@ -126,161 +126,143 @@
 </style>
 
 
-
-  <!-- 제품 소개 -->
-   <section class="products">
+<!-- 제품 소개 -->
+<section class="products">
   <h2 class="section-title">おすすめ</h2>
   <div class="product-list-wrapper">
     <div class="product-list">
+
+      <!-- 1번 제품 -->
       <div class="product-item">
-        <div class="product-image"></div>
-        <p class="product-name">商品名1</p>
+        <div class="product-image" style="
+             width:100%;
+             aspect-ratio:1/1;  /* 정사각형 */
+             background-image:url('images/main_p1.jpg');
+             background-size:cover;
+             background-position:center;">
+        </div>
+        <p class="product-name">[日々澄み 肌和] 化粧水</p>
         <div class="product-price-wrapper">
           <span class="product-tax">税込</span>
-          <span class="product-price">¥1,000</span>
+          <span class="product-price">¥1,990</span>
         </div>
       </div>
+
+      <!-- 2번 제품 -->
       <div class="product-item">
-        <div class="product-image"></div>
-        <p class="product-name">商品名2</p>
+        <div class="product-image" style="
+             width:100%;
+             aspect-ratio:1/1;
+             background-image:url('images/main_p2.jpg');
+             background-size:cover;
+             background-position:center;">
+        </div>
+        <p class="product-name">[日々澄み 肌和] 乳液</p>
         <div class="product-price-wrapper">
           <span class="product-tax">税込</span>
-          <span class="product-price">¥2,000</span>
+          <span class="product-price">¥1,990</span>
         </div>
       </div>
+
+      <!-- 3번 제품 -->
       <div class="product-item">
-        <div class="product-image"></div>
-        <p class="product-name">商品名3</p>
+        <div class="product-image" style="
+             width:100%;
+             aspect-ratio:1/1;
+             background-image:url('images/main_p3.jpg');
+             background-size:cover;
+             background-position:center;">
+        </div>
+        <p class="product-name">[日々澄み 肌和] 日焼け止め</p>
         <div class="product-price-wrapper">
           <span class="product-tax">税込</span>
-          <span class="product-price">¥3,000</span>
+          <span class="product-price">¥1,490</span>
         </div>
       </div>
+
+      <!-- 4번 제품 -->
       <div class="product-item">
-        <div class="product-image"></div>
-        <p class="product-name">商品名4</p>
+        <div class="product-image" style="
+             width:100%;
+             aspect-ratio:1/1;
+             background-image:url('images/main_p4.jpg');
+             background-size:cover;
+             background-position:center;">
+        </div>
+        <p class="product-name">[日々澄み 肌和] リップクリーム</p>
         <div class="product-price-wrapper">
           <span class="product-tax">税込</span>
-          <span class="product-price">¥4,000</span>
+          <span class="product-price">¥590</span>
         </div>
       </div>
-      <div class="product-item">
-        <div class="product-image"></div>
-        <p class="product-name">商品名5</p>
-        <div class="product-price-wrapper">
-          <span class="product-tax">税込</span>
-          <span class="product-price">¥5,000</span>
-        </div>
-      </div>
-      <div class="product-item">
-        <div class="product-image"></div>
-        <p class="product-name">商品名6</p>
-        <div class="product-price-wrapper">
-          <span class="product-tax">税込</span>
-          <span class="product-price">¥6,000</span>
-        </div>
-      </div>
+
     </div>
   </div>
 </section>
 
+
+
 <!-- ----------------------------
-   이벤트 소개 (1440 x 400)
+   이벤트 소개 (꽉 찬 2개 레이아웃)
 ---------------------------- -->
 <section class="events-section">
   <h2 class="events-title">イベント</h2>
 
   <div class="events-inner">
     <a class="event-card" href="https://example.com/event1" target="_blank" rel="noopener noreferrer" aria-label="イベント1">
-      <img src="images/event1.jpg" alt="イベント1 イメージ">
+      <img src="images/1.jpg" alt="イベント1 イメージ">
     </a>
 
     <a class="event-card" href="https://example.com/event2" target="_blank" rel="noopener noreferrer" aria-label="イベント2">
-      <img src="images/event2.jpg" alt="イベント2 イメージ">
-    </a>
-
-    <a class="event-card" href="https://example.com/event3" target="_blank" rel="noopener noreferrer" aria-label="イベント3">
-      <img src="images/event3.jpg" alt="イベント3 イメージ">
+      <img src="images/2.jpg" alt="イベント2 イメージ">
     </a>
   </div>
 </section>
 
 <style>
-/* 이벤트 섹션 (폭 1440px, 높이 400px) */
+/* 이벤트 섹션 */
 .events-section {
   width: 100%;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
+  padding: 60px 0;
   box-sizing: border-box;
-  margin: 0 auto;
-  padding: 60px 0; /* 위아래 여백 조금 넉넉히 */
+  background-color: #fff;
 }
 
-/* 제목 */
 .events-title {
   font-size: 28px;
-  margin: 0 0 12px 0;
+  margin-bottom: 24px;
   color: #b3d8f7;
   text-align: center;
 }
 
-/* 내부 컨테이너: 추천 섹션과 동일한 폭으로 조정 */
+/* 내부 컨테이너: 꽉 차게 */
 .events-inner {
   width: 100%;
-  max-width: 1440px; /* 고정값 → max-width로 변경 */
-  height: auto; /* 높이 자동으로 변경 */
-  box-sizing: border-box;
   display: flex;
-  justify-content: space-between;
-  align-items: center;
-  gap: 18px;
-  margin: 0 auto;
-  padding: 0 20px; /* 추천 섹션과 동일한 여백 */
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: stretch;
+  gap: 20px;
 }
 
-/* 각 이벤트 카드 (정확한 이미지 박스 크기 426x252) */
+/* 각 이벤트 카드 */
 .event-card {
-  display: block;
-  width: 426px;
-  height: 252px;
-  box-sizing: border-box;
-  border-radius: 6px;
+  flex: 1 1 calc(50% - 20px); /* 화면의 절반씩 차지 */
+  aspect-ratio: 16 / 9; /* 자동 비율 유지 (16:9 형태) */
+  border-radius: 8px;
   overflow: hidden;
-  text-decoration: none;
   background-color: #eee;
-  transition: transform 0.18s ease, box-shadow 0.18s ease;
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
 }
 
-/* 이미지가 박스에 꽉 차도록 */
+/* 이미지 꽉 채우기 */
 .event-card img {
-  display: block;
   width: 100%;
   height: 100%;
   object-fit: cover;
-  vertical-align: middle;
+  display: block;
 }
 
-/* 반응형 */
-@media (max-width: 980px) {
-  .events-inner {
-    flex-wrap: wrap;
-    gap: 16px;
-    height: auto;
-    padding: 16px;
-  }
-  .event-card {
-    width: calc(50% - 8px);
-    height: 200px;
-  }
-}
-
-@media (max-width: 560px) {
-  .event-card {
-    width: 100%;
-    height: 160px;
-  }
-}
 </style>
 
 

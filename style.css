@@ -40,7 +40,7 @@ body {
 }
 
 .top-nav a {
-  color: white;
+  color: #fff;
   text-decoration: none;
   transition: opacity 0.3s ease;
 }
@@ -50,7 +50,7 @@ body {
 }
 
 .top-nav .divider {
-  color: white;
+  color: #fff;
   opacity: 0.7;
   font-weight: 300;
 }
@@ -68,7 +68,7 @@ body {
   justify-content: space-between;
   align-items: center;
   padding: 0 40px;
-  background-color: #ffffff;
+  background-color: #fff;
   border-bottom: 1px solid #e0e0e0;
   box-sizing: border-box;
   z-index: 999;
@@ -100,7 +100,7 @@ body {
 }
 
 /* ----------------------------
-   메인 비주얼 (자동 슬라이드)
+   메인 비주얼
 ---------------------------- */
 .main-visual {
   width: 100%;
@@ -140,26 +140,6 @@ body {
   object-fit: cover;
 }
 
-/* < > 버튼 스타일 (배경 없이 흰색만) */
-.prev-btn, .next-btn {
-  position: absolute;
-  top: 50%;
-  transform: translateY(-50%);
-  background: none;
-  border: none;
-  color: white;
-  font-size: 36px;
-  font-weight: 300;
-  cursor: pointer;
-  transition: opacity 0.3s ease;
-}
-
-.prev-btn:hover, .next-btn:hover {
-  opacity: 0.7;
-}
-
-.prev-btn { left: 30px; }
-.next-btn { right: 30px; }
 
 /* 페이지 표시 (가운데 하단, 네비게이션바 색상 동일, 불투명) */
 .slide-indicator {
@@ -202,27 +182,110 @@ p {
 /* ----------------------------
    제품 리스트
 ---------------------------- */
-.product-list-wrapper {
+
+/* ---------------- 추천 제품 섹션 ---------------- */
+.products {
   width: 100%;
-  overflow-x: auto;
-  padding-left: 20px;
+  padding: 80px 0;
+  background-color: #fff;
   box-sizing: border-box;
 }
 
+/* 제목 */
+.section-title {
+  font-size: 28px;
+  margin-bottom: 40px;
+  color: #b3d8f7;
+  text-align: center;
+}
+
+/* 리스트 전체 폭: 화면 끝까지 */
+.product-list-wrapper {
+  width: 100%;
+  padding: 0 2vw; /* 화면 끝에서 살짝 여백 */
+  box-sizing: border-box;
+}
+
+/* 4개 정렬, 화면 꽉 채움 */
 .product-list {
   display: flex;
-  gap: 20px;
-  flex-wrap: nowrap;
-  width: 1440px;
+  justify-content: center;   /* 🔹 가로 중앙 정렬 */
+  align-items: flex-start;
+  flex-wrap: wrap;
+  gap: 50px;
+  max-width: 1100px;
+  width: 100%;
+  margin: 0 auto;            /* 🔹 부모 기준 가운데 정렬 */
   box-sizing: border-box;
 }
 
 .product-item {
-  flex: 0 0 calc((100% - 5*20px)/6);
+  text-align: center;
+  transition: transform 0.3s ease;
+}
+
+.product-item:hover {
+  transform: translateY(-6px);
+}
+
+.product-image {
+  width: 100%;
+  aspect-ratio: 4 / 5;
+  background-color: #eee;
+  border-radius: 12px;
+  overflow: hidden;
+  margin-bottom: 12px;
+}
+
+.product-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* 텍스트 */
+.product-name {
+  font-size: 18px;
+  margin-bottom: 4px;
+  color: #333;
+}
+
+.product-price-wrapper {
+  font-size: 15px;
+  color: #555;
+}
+
+/* 반응형 */
+@media (max-width: 1024px) {
+  .product-list {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+@media (max-width: 600px) {
+  .product-list {
+    grid-template-columns: 1fr;
+  }
+}
+
+
+.product-list {
+  display: flex;
+  flex-wrap: wrap;          /* 줄바꿈 허용 */
+  justify-content: center;  /* 가로 중앙 정렬 */
+  gap: 40px;                /* 제품 사이 간격 */
+  max-width: 1200px;        /* 전체 폭 제한 */
+  margin: 0 auto;           /* 부모 기준 가운데 정렬 */
+  box-sizing: border-box;
+}
+
+.product-item {
+  flex: 0 0 calc(25% - 30px);  /* 4개 한 줄, gap 고려 */
   display: flex;
   flex-direction: column;
-  align-items: center;
+  align-items: center;         /* 이미지와 텍스트 가운데 정렬 */
+  box-sizing: border-box;
 }
+
 
 .product-image {
   width: 200px;
@@ -277,6 +340,14 @@ p {
   line-height: 1.6;      /* body와 동일하게 */
 }
 
+/* 오스스메와 이벤트 사이 여백 줄이기 */
+.products {
+  padding-bottom: 10px; /* 아래 여백 줄이기 */
+}
+
+.events-section {
+  padding-top: 10px; /* 위 여백 줄이기 */
+}
 
 
 /* ----------------------------
@@ -295,3 +366,23 @@ p {
   .nav li a { font-size: 14px; }
   .top-nav a { font-size: 13px; }
 }
+
+.breadcrumb {
+  font-size: 14px;
+  height: 30px;
+  line-height: 30px;
+  background-color: #fff;
+  padding-left: 40px;
+  white-space: nowrap;
+}
+
+.breadcrumb a {
+  text-decoration: none;
+  color: #333;
+  margin-right: 5px;
+}
+
+.breadcrumb span {
+  color: #999;
+}
+
